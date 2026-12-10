@@ -1,18 +1,89 @@
-# 💫 About Me:
-👨‍💻 Hey there! I'm Hussein Agamy<br><br>🚀 Aspiring Full-Stack Software Engineer | IT Student<br><br>💡 Turning ideas into code and code into meaningful experiences.<br><br>I'm passionate about Software Engineering & Web Development, with a focus on creating modern, creative, and scalable applications.<br><br>🌱 Currently exploring Next.js, React, TypeScript, JavaScript & Python, while building real-world projects and sharpening my problem-solving skills.<br><br>⚡ What I'm Into<br><br>💻 Full-Stack Development  |  🎨 Creative Web Experiences<br><br>🧠 Problem Solving  |  🛠️ Building Real-World Projects<br><br>🧰 Technologies & Tools<br><br>Next.js React TypeScript JavaScript Python HTML5 CSS3 Git GitHub<br><br>🌌 Beyond the Code<br><br>I believe in continuous learning, experimenting with new technologies, and pushing beyond my limits.<br><br>🤝 Open to collaboration, new ideas, and exciting opportunities.
+# 👨‍💻 HUSSEIN AGAMY
 
+### 🚀 Aspiring Full-Stack Software Engineer | IT Student
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/HussienAgamy) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/hussien_agamy) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](www.linkedin.com/in/hussien-agamy-097456303) 
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+Ideas+Into+Reality;Frontend+Development+Enthusiast;Exploring+Next.js+%26+TypeScript;Always+Learning.+Always+Building](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=650\&lines=Building+Ideas+Into+Reality;Frontend+Development+Enthusiast;Exploring+Next.js+%26+TypeScript;Always+Learning.+Always+Building)." alt="Typing SVG" />
+\</p>
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Three js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=hussien-agamy&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=hussien-agamy&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=hussien-agamy&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,100:2563EB&height=3&section=header](https://capsule-render.vercel.app/api?type=rect\&color=0:0F172A,100:2563EB\&height=3\&section=header)" width="100%" />
+\</p>
 
----
-[![](https://komarev.com/ghpvc/?username=hussien-agamy&icon=0&color=0)](https://visitcount.itsvg.in)
+## 💫 About Me
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+👋 Hey there! I'm **Hussein Agamy**, an IT student passionate about technology, software engineering, and creative web development.
+
+💡 I love turning ideas into interactive digital experiences and building applications that combine modern design with meaningful functionality.
+
+🌱 Currently exploring **Next.js, React, TypeScript, JavaScript, and Python**, while strengthening my software engineering fundamentals and problem-solving skills.
+
+🎯 My goal is to become a skilled Full-Stack Software Engineer and build products that make a difference.
+
+✨ Always curious. Always experimenting. Always building.
+
+## ⚡ What I'm Passionate About
+
+💻 **Web Development** — Building modern and responsive applications.
+
+🎨 **UI/UX Design** — Creating beautiful and intuitive user experiences.
+
+🧠 **Problem Solving** — Turning complex challenges into simple solutions.
+
+🚀 **Innovation** — Exploring creative ideas and emerging technologies.
+
+🤝 **Collaboration** — Learning, sharing, and building with others.
+
+## 🧰 Tech Stack & Tools
+
+### 🌐 Frontend Development
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=nextjs,react,ts,js,html,css,tailwind,sass,bootstrap](https://skillicons.dev/icons?i=nextjs,react,ts,js,html,css,tailwind,sass,bootstrap)" />
+\</p>
+
+### 💻 Programming & Development Tools
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,git,github,vscode,vercel](https://skillicons.dev/icons?i=python,git,github,vscode,vercel)" />
+\</p>
+
+### 🎨 Design & Creative Tools
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=figma,threejs](https://skillicons.dev/icons?i=figma,threejs)" />
+\</p>
+
+### 🌍 Other Interests
+
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Software_Engineering-0F172A?style=for-the-badge&logo=codefactor&logoColor=38BDF8](https://img.shields.io/badge/Software_Engineering-0F172A?style=for-the-badge\&logo=codefactor\&logoColor=38BDF8)" />
+&#x20; \<img src="[https://img.shields.io/badge/Networking-0F172A?style=for-the-badge&logo=cisco&logoColor=38BDF8](https://img.shields.io/badge/Networking-0F172A?style=for-the-badge\&logo=cisco\&logoColor=38BDF8)" />
+&#x20; \<img src="[https://img.shields.io/badge/UI%2FUX_Design-0F172A?style=for-the-badge&logo=figma&logoColor=F24E1E](https://img.shields.io/badge/UI%2FUX_Design-0F172A?style=for-the-badge\&logo=figma\&logoColor=F24E1E)" />
+\</p>
+
+## 🌐 Connect With Me
+
+\<p align="left">   \<a href="[https://linkedin.com/in/hussien-agamy-097456303](https://linkedin.com/in/hussien-agamy-097456303)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://facebook.com/HussienAgamy](https://facebook.com/HussienAgamy)">     \<img src="[https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge\&logo=facebook\&logoColor=white)" />   \</a>   \<a href="[https://instagram.com/hussien_agamy](https://instagram.com/hussien_agamy)">     \<img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" />   \</a> \</p>
+
+## 📊 GitHub Analytics
+
+\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=hussien-agamy&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=hussien-agamy\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" />   \<img width="49%" src="[https://streak-stats.demolab.com?user=hussien-agamy&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=hussien-agamy\&theme=tokyonight\&hide_border=true)" /> \</p>
+
+\<p align="center">   \<img width="45%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=hussien-agamy&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=hussien-agamy\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+
+## 🐍 Contribution Activity
+
+\<p align="center">
+&#x20; \<img src="[https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg)" alt="GitHub Contribution Snake" width="100%" />
+\</p>
+
+## ✨ Developer Mindset
+
+\<p align="center">   \<b>Dream Big. Think Creatively. Build Fearlessly.\</b>   \<br/>   \<i>Every great product starts with an idea and a single line of code.\</i> \</p>
+
+\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=hussien-agamy&style=for-the-badge&color=2563EB&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=hussien-agamy\&style=for-the-badge\&color=2563EB\&label=PROFILE+VIEWS)" /> \</p>
+
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:0F172A&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:2563EB,100:0F172A\&height=120\&section=footer)" width="100%" />
+\</p>
